@@ -11,7 +11,7 @@ namespace Practica_Hilos
         {
             InitializeComponent();
 
-            // Asignar colores distintos a cada barra
+            // Asignar colores a cada barra
             progressBar1.ColorInicio = Color.Red;
             progressBar1.ColorFin = Color.Orange;
 
@@ -31,7 +31,7 @@ namespace Practica_Hilos
                     barra.Value = i;
                     barra.Refresh();
                 }));
-                Thread.Sleep(50); // Simula trabajo
+                Thread.Sleep(50);
             }
         }
 
