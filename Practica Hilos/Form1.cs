@@ -7,11 +7,13 @@ namespace Practica_Hilos
 {
     public partial class Form1 : Form
     {
+        private Random rnd = new Random();
+
         public Form1()
         {
             InitializeComponent();
 
-            // Asignar colores a cada barra
+            // Asignar colores distintos a cada barra
             progressBar1.ColorInicio = Color.Red;
             progressBar1.ColorFin = Color.Orange;
 
@@ -22,37 +24,44 @@ namespace Practica_Hilos
             progressBar3.ColorFin = Color.Magenta;
         }
 
-        private void EjecutarHilo(ColoredProgressBar barra)
+        private void EjecutarHilo(ColoredProgressBar barra, int delayBase)
         {
             for (int i = 0; i <= 100; i++)
             {
-                barra.Invoke((Action)(() =>
+                try
                 {
-                    barra.Value = i;
-                    barra.Refresh();
-                }));
-                Thread.Sleep(50);
+                    if (this.IsHandleCreated && !barra.IsDisposed)
+                    {
+                        this.Invoke((Action)(() =>
+                        {
+                            barra.Value = i;
+                            barra.Refresh();
+                        }));
+                    }
+                }
+                catch { break; }
+
+                Thread.Sleep(delayBase + rnd.Next(0, 60));
             }
         }
 
         private void btnHilo1_Click(object sender, EventArgs e)
         {
-            Thread t1 = new Thread(() => EjecutarHilo(progressBar1)) { IsBackground = true };
-            t1.Start();
+            new Thread(() => EjecutarHilo(progressBar1, 10)) { IsBackground = true }.Start();
         }
 
         private void btnHilo2_Click(object sender, EventArgs e)
         {
-            Thread t2 = new Thread(() => EjecutarHilo(progressBar2)) { IsBackground = true };
-            t2.Start();
+            new Thread(() => EjecutarHilo(progressBar2, 20)) { IsBackground = true }.Start();
         }
 
         private void btnHilo3_Click(object sender, EventArgs e)
         {
-            Thread t3 = new Thread(() => EjecutarHilo(progressBar3)) { IsBackground = true };
-            t3.Start();
+            new Thread(() => EjecutarHilo(progressBar3, 30)) { IsBackground = true }.Start();
         }
     }
 }
+
+
 
 

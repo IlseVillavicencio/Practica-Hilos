@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Practica Hilos.exe" version="1.0.0.1" publicKeyToken="f94cf68176c40158" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Practica Hilos" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Practica Hilos.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Opciones del manifiesto de Control de cuentas de usuario
+          Si quiere cambiar el nivel de Control de cuentas de usuario de Windows, reemplace el
+          nodo requestedExecutionLevel por alguno de los siguientes.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         Si desea usar la virtualización de archivos y del Registro para la
+         compatibilidad con versiones anteriores, elimine el nodo requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Practica Hilos.exe" size="12704">
+      <assemblyIdentity name="Practica Hilos" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>sS/llgefSLPQwSgQXOU+YiE3O/B2mbAjU5qDpLe2X/Q=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Practica Hilos.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=ILSE\ilse_" issuerKeyHash="def6910cad57d4489547441106874fba6c295416" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>L9ke6icL4zb3oY54bsnA+OBc8ffTGTs5XUvluTrNI2o=</DigestValue></Reference></SignedInfo><SignatureValue>KvLxTNg30zkTekWkRBEAgj1LDSOWmuyXHU97PBo4STXeejtD/yL51kdxx69TRGDNHWI2nx9N6baPs2j+NVee4f25QwSCEUPkBGBfGMQ5yCB8IN064RqUEXuwWOXWCsJhHGHV3MlJA6OE7tSuKNat9ItPUFLe2QW8gx40anIkWiI=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>wznPw78+k3axzbvLFZ5tm7s7Px9nLdeQXG+iREBwXHB3mtiS4Sku3kV7eSuEH2Rts0eW67ai7KnD9z9es1HCZVdmEOjze3BBGUgo/P4q2ckF2C8gmECx9az/J+y/nOXWapah8O4uS3bHh5M8Mua6YJpv9XoWsw7y6pO+1+8aNY0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="6a23cd3ab9e54b5d393b19d3f7f15ce0f8c0c96e788ea1f736e30b27ea1ed92f" Description="" Url=""><as:assemblyIdentity name="Practica Hilos.exe" version="1.0.0.1" publicKeyToken="f94cf68176c40158" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=ILSE\ilse_</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>WDu9UXaYh/kh+VUgWsNpLFq+4pvBeiq6O3cyxdAKbnY=</DigestValue></Reference></SignedInfo><SignatureValue>LZWRzVS+awUPs07HSGNC6HUFT9Fi/+5qc5DLvAX70dgvEkM4dRyUngi3Y3jsPsxguV0rJ3mLiuLcUO6zyxOtXcvxONFjOoJjYIuA0Be9e18d1ZVIiMxX9Tnks4sIq7cJyslmTknKpJvw6EJWdA0l4pOtbcT9ju4QEm5435h1w18=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>wznPw78+k3axzbvLFZ5tm7s7Px9nLdeQXG+iREBwXHB3mtiS4Sku3kV7eSuEH2Rts0eW67ai7KnD9z9es1HCZVdmEOjze3BBGUgo/P4q2ckF2C8gmECx9az/J+y/nOXWapah8O4uS3bHh5M8Mua6YJpv9XoWsw7y6pO+1+8aNY0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBwTCCASqgAwIBAgIQO4tnD28OtYhC+qMVc+iNIjANBgkqhkiG9w0BAQsFADAfMR0wGwYDVQQDHhQASQBMAFMARQBcAGkAbABzAGUAXzAeFw0yNTA5MjIwNTQ5MjJaFw0yNjA5MjIxMTQ5MjJaMB8xHTAbBgNVBAMeFABJAEwAUwBFAFwAaQBsAHMAZQBfMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDDOc/Dvz6TdrHNu8sVnm2buzs/H2ct15Bcb6JEQHBccHea2JLhKS7eRXt5K4QfZG2zR5brtqLsqcP3P16zUcJlV2YQ6PN7cEEZSCj8/irZyQXYLyCYQLH1rP8n7L+c5dZqlqHw7i5LdseHkzwy5rpgmm/1ehazDvLqk77X7xo1jQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBACjQSNx5A3HIqiGBxj4rrRmEUIlRh42z7x5nBooOuc0XYmtmqAt4AMxTUK0YmYzOmDVJu3NlOcUG/Q10CeLOVxQa1VRyhIMBpj7kVhh7Sa8W2zlMilqi8DSrcvL4gci3iMy1bJMKh7++SCXTrGb0+e3T2ZT/AMJPwl54q9krqYpE</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
