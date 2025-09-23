@@ -13,7 +13,7 @@ namespace Practica_Hilos
         {
             InitializeComponent();
 
-            // Asignar colores distintos a cada barra
+            // Colores de cada barra de progreso
             progressBar1.ColorInicio = Color.Red;
             progressBar1.ColorFin = Color.Orange;
 
